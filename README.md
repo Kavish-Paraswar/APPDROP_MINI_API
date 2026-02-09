@@ -65,3 +65,7 @@ curl -X DELETE http://localhost:8080/pages/{id}
 ## Notes
 - `type` must be one of: `banner`, `product_grid`, `text`, `image`, `spacer`.
 - Home page cannot be deleted.
+
+#OUTPUT-
+<img width="755" height="988" alt="Screenshot 2026-02-09 140623" src="https://github.com/user-attachments/assets/7edb1740-0d43-4b1e-9f33-c4aeac1f50aa" />
+
